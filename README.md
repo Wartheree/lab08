@@ -173,4 +173,4 @@ text3
         run: docker build -t logger .
 ```
 
-6) Изменения в ci.yml запушены в репозиторий
+6) Изменения в ci.yml и Dockerfile запушены в репозиторий
